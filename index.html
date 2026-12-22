@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="calc">
+    <h1>Calculator</h1>
+    <div class="screen">
+      <div id="history"></div>
+      <div id="display">0</div>
+    </div>
+    <div class="keys">
+      <button class="clear wide" onclick="clearAll()">C</button>
+      <button class="clear" onclick="del()">DEL</button>
+      <button class="op" onclick="operator('÷')">÷</button>
+      <button onclick="digit('7')">7</button>
+      <button onclick="digit('8')">8</button>
+      <button onclick="digit('9')">9</button>
+      <button class="op" onclick="operator('×')">×</button>
+      <button onclick="digit('4')">4</button>
+      <button onclick="digit('5')">5</button>
+      <button onclick="digit('6')">6</button>
+      <button class="op" onclick="operator('-')">−</button>
+      <button onclick="digit('1')">1</button>
+      <button onclick="digit('2')">2</button>
+      <button onclick="digit('3')">3</button>
+      <button class="op" onclick="operator('+')">+</button>
+      <button onclick="digit('0')">0</button>
+      <button onclick="digit('.')">.</button>
+      <button class="equals" onclick="calculate()">=</button>
+    </div>
+    <p>Designed by Adhithi S</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
